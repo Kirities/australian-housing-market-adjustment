@@ -132,12 +132,12 @@ def chart_panel(top, title, unit, ticks, xs, xlabels, series, reference=None):
 def render_figure(annual, quarters):
     elements = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="788" viewBox="0 0 960 788" role="img" aria-labelledby="title desc">',
-        '<title id="title">The Australian housing cycle, 2018–2023</title>',
+        '<title id="title">Price dynamics and supply adjustment in Australian housing, 2018–2023</title>',
         '<desc id="desc">Dwelling prices and transfers peak in different years, while completions stay below 2018 levels. Quarterly starts surge in mid-2021 and then fall.</desc>',
         '<rect width="960" height="788" fill="#fff"/>',
         '<g font-family="system-ui, Segoe UI, Arial, sans-serif">',
-        label(46, 54, "The Australian housing cycle, 2018–2023", 33, weight=700),
-        label(46, 82, "Prices, transfer activity and the construction pipeline", 17, MUTED),
+        label(46, 54, "Price dynamics and supply adjustment", 33, weight=700),
+        label(46, 82, "Australian housing, 2018–2023", 17, MUTED),
     ]
     indexed = [
         (name, color, dash, [100 * row[key] / annual[0][key] for row in annual])

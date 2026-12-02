@@ -1,6 +1,8 @@
-# The Australian Housing Cycle, 2018–2023
+# Price Dynamics and Supply Adjustment in Australian Housing
 
 [简体中文](report.zh-CN.md) · [Project overview](README.md)
+
+**Turnover and the construction pipeline, 2018–2023**
 
 ## Abstract
 

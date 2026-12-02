@@ -1,8 +1,8 @@
-# The Australian Housing Cycle, 2018–2023
+# Price Dynamics and Supply Adjustment in Australian Housing
 
 [简体中文](README.zh-CN.md)
 
-## Prices, turnover and the construction pipeline
+## Turnover and the construction pipeline, 2018–2023
 
 This research report examines why housing prices, property transfers and new construction followed different paths through Australia’s pandemic-era housing cycle. It reconstructs a national quarterly record from two historical Australian Bureau of Statistics releases and uses it to revisit the original study’s price–quantity calculations.
 
