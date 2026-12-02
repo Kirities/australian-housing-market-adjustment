@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="788" viewBox="0 0 960 788" role="img" aria-labelledby="title desc">
+<title id="title">The Australian housing cycle, 2018–2023</title>
+<desc id="desc">Dwelling prices and transfers peak in different years, while completions stay below 2018 levels. Quarterly starts surge in mid-2021 and then fall.</desc>
+<rect width="960" height="788" fill="#fff"/>
+<g font-family="system-ui, Segoe UI, Arial, sans-serif">
+<text x="46" y="54" font-size="33" fill="#17283c" text-anchor="start" font-weight="700">The Australian housing cycle, 2018–2023</text>
+<text x="46" y="82" font-size="17" fill="#47596e" text-anchor="start" font-weight="400">Prices, transfer activity and the construction pipeline</text>
+<text x="46" y="124" font-size="21" fill="#17283c" text-anchor="start" font-weight="700">A   Annual market indicators</text>
+<text x="46" y="147" font-size="14" fill="#47596e" text-anchor="start" font-weight="400">Index (2018 = 100)</text>
+<line x1="87" y1="368.0" x2="900" y2="368.0" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="373.0" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">70</text>
+<line x1="87" y1="333.33333333333337" x2="900" y2="333.33333333333337" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="338.33333333333337" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">85</text>
+<line x1="87" y1="298.66666666666663" x2="900" y2="298.66666666666663" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="303.66666666666663" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">100</text>
+<line x1="87" y1="264.0" x2="900" y2="264.0" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="269.0" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">115</text>
+<line x1="87" y1="229.33333333333331" x2="900" y2="229.33333333333331" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="234.33333333333331" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">130</text>
+<line x1="87" y1="194.66666666666666" x2="900" y2="194.66666666666666" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="199.66666666666666" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">145</text>
+<line x1="87" y1="160.0" x2="900" y2="160.0" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="165.0" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">160</text>
+<line x1="87" y1="298.66666666666663" x2="900" y2="298.66666666666663" stroke="#8d9eaf" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="87.0" y1="368" x2="87.0" y2="373" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="87.0" y="392" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2018</text>
+<line x1="249.6" y1="368" x2="249.6" y2="373" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="249.6" y="392" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2019</text>
+<line x1="412.2" y1="368" x2="412.2" y2="373" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="412.2" y="392" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2020</text>
+<line x1="574.8" y1="368" x2="574.8" y2="373" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="574.8" y="392" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2021</text>
+<line x1="737.4" y1="368" x2="737.4" y2="373" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="737.4" y="392" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2022</text>
+<line x1="900.0" y1="368" x2="900.0" y2="373" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="900.0" y="392" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2023</text>
+<polyline points="87.00,298.67 249.60,289.79 412.20,271.59 574.80,209.42 737.40,218.44 900.00,199.57" fill="none" stroke="#1c609e" stroke-width="3" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="87.00" cy="298.67" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="249.60" cy="289.79" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="412.20" cy="271.59" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="574.80" cy="209.42" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="737.40" cy="218.44" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="900.00" cy="199.57" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<line x1="87" y1="416" x2="117" y2="416" stroke="#1c609e" stroke-width="3" stroke-dasharray=""/>
+<text x="127" y="421" font-size="14" fill="#17283c" text-anchor="start" font-weight="400">December mean stock price</text>
+<polyline points="87.00,298.67 249.60,297.56 412.20,278.39 574.80,185.13 737.40,256.72 900.00,254.61" fill="none" stroke="#a84b08" stroke-width="3" stroke-dasharray="8 5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="87.00" cy="298.67" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="249.60" cy="297.56" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="412.20" cy="278.39" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="574.80" cy="185.13" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="737.40" cy="256.72" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="900.00" cy="254.61" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<line x1="342" y1="416" x2="372" y2="416" stroke="#a84b08" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="382" y="421" font-size="14" fill="#17283c" text-anchor="start" font-weight="400">Annual dwelling transfers</text>
+<polyline points="87.00,298.67 249.60,316.31 412.20,338.23 574.80,341.39 737.40,347.02 900.00,345.16" fill="none" stroke="#14725c" stroke-width="3" stroke-dasharray="3 5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="87.00" cy="298.67" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="249.60" cy="316.31" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="412.20" cy="338.23" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="574.80" cy="341.39" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="737.40" cy="347.02" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="900.00" cy="345.16" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<line x1="597" y1="416" x2="627" y2="416" stroke="#14725c" stroke-width="3" stroke-dasharray="3 5"/>
+<text x="637" y="421" font-size="14" fill="#17283c" text-anchor="start" font-weight="400">Annual completions (SA sum)</text>
+<text x="46" y="452" font-size="21" fill="#17283c" text-anchor="start" font-weight="700">B   Quarterly construction pipeline</text>
+<text x="46" y="475" font-size="14" fill="#47596e" text-anchor="start" font-weight="400">Thousands of dwellings, seasonally adjusted</text>
+<line x1="87" y1="696.0" x2="900" y2="696.0" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="701.0" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">30</text>
+<line x1="87" y1="644.0" x2="900" y2="644.0" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="649.0" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">40</text>
+<line x1="87" y1="592.0" x2="900" y2="592.0" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="597.0" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">50</text>
+<line x1="87" y1="540.0" x2="900" y2="540.0" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="545.0" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">60</text>
+<line x1="87" y1="488.0" x2="900" y2="488.0" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="493.0" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">70</text>
+<line x1="87.0" y1="696" x2="87.0" y2="701" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="87.0" y="720" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2018 Q1</text>
+<line x1="228.3913043478261" y1="696" x2="228.3913043478261" y2="701" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="228.3913043478261" y="720" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2019 Q1</text>
+<line x1="369.7826086956522" y1="696" x2="369.7826086956522" y2="701" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="369.7826086956522" y="720" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2020 Q1</text>
+<line x1="511.17391304347825" y1="696" x2="511.17391304347825" y2="701" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="511.17391304347825" y="720" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2021 Q1</text>
+<line x1="652.5652173913044" y1="696" x2="652.5652173913044" y2="701" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="652.5652173913044" y="720" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2022 Q1</text>
+<line x1="793.9565217391304" y1="696" x2="793.9565217391304" y2="701" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="793.9565217391304" y="720" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2023 Q1</text>
+<polyline points="87.00,528.06 122.35,554.21 157.70,560.34 193.04,598.23 228.39,613.91 263.74,614.26 299.09,639.24 334.43,628.67 369.78,608.99 405.13,630.57 440.48,631.10 475.83,582.09 511.17,576.82 546.52,506.51 581.87,552.26 617.22,582.78 652.57,599.04 687.91,605.33 723.26,617.83 758.61,637.30 793.96,613.25 829.30,635.00 864.65,654.62 900.00,646.45" fill="none" stroke="#1c609e" stroke-width="3" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="87.00" cy="528.06" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="122.35" cy="554.21" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="157.70" cy="560.34" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="193.04" cy="598.23" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="228.39" cy="613.91" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="263.74" cy="614.26" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="299.09" cy="639.24" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="334.43" cy="628.67" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="369.78" cy="608.99" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="405.13" cy="630.57" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="440.48" cy="631.10" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="475.83" cy="582.09" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="511.17" cy="576.82" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="546.52" cy="506.51" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="581.87" cy="552.26" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="617.22" cy="582.78" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="652.57" cy="599.04" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="687.91" cy="605.33" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="723.26" cy="617.83" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="758.61" cy="637.30" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="793.96" cy="613.25" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="829.30" cy="635.00" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="864.65" cy="654.62" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="900.00" cy="646.45" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<line x1="87" y1="744" x2="117" y2="744" stroke="#1c609e" stroke-width="3" stroke-dasharray=""/>
+<text x="127" y="749" font-size="14" fill="#17283c" text-anchor="start" font-weight="400">Dwelling commencements</text>
+<polyline points="87.00,573.57 122.35,565.40 157.70,554.93 193.04,572.83 228.39,579.28 263.74,583.47 299.09,602.96 334.43,588.16 369.78,606.47 405.13,612.73 440.48,622.61 475.83,620.32 511.17,614.56 546.52,613.08 581.87,621.09 617.22,629.00 652.57,628.74 687.91,630.66 723.26,621.95 758.61,624.15 793.96,618.07 829.30,639.19 864.65,624.40 900.00,614.66" fill="none" stroke="#14725c" stroke-width="3" stroke-dasharray="3 5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="87.00" cy="573.57" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="122.35" cy="565.40" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="157.70" cy="554.93" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="193.04" cy="572.83" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="228.39" cy="579.28" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="263.74" cy="583.47" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="299.09" cy="602.96" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="334.43" cy="588.16" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="369.78" cy="606.47" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="405.13" cy="612.73" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="440.48" cy="622.61" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="475.83" cy="620.32" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="511.17" cy="614.56" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="546.52" cy="613.08" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="581.87" cy="621.09" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="617.22" cy="629.00" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="652.57" cy="628.74" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="687.91" cy="630.66" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="723.26" cy="621.95" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="758.61" cy="624.15" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="793.96" cy="618.07" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="829.30" cy="639.19" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="864.65" cy="624.40" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="900.00" cy="614.66" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<line x1="342" y1="744" x2="372" y2="744" stroke="#14725c" stroke-width="3" stroke-dasharray="3 5"/>
+<text x="382" y="749" font-size="14" fill="#17283c" text-anchor="start" font-weight="400">Dwelling completions</text>
+<text x="46" y="773" font-size="13" fill="#47596e" text-anchor="start" font-weight="400">Based on Australian Bureau of Statistics data, March 2024 releases.</text>
+</g></svg>
