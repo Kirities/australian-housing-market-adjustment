@@ -163,6 +163,57 @@ def render_figure(annual, quarters):
     (ROOT / "figures" / "housing-cycle.svg").write_text("\n".join(elements) + "\n", encoding="utf-8", newline="\n")
 
 
+def turnover_changes(quarters):
+    """Compare adjacent four-quarter windows, splitting the ratio symmetrically."""
+    annualize(quarters)
+    results = []
+    for end in range(8, len(quarters) + 1):
+        before, after = quarters[end-8:end-4], quarters[end-4:end]
+        date = after[-1]
+        for basis in ("end", "mean"):
+            def denominator(window):
+                stocks = [q["dwelling_stock_count"] for q in window]
+                return stocks[-1] if basis == "end" else sum(stocks) / 4
+
+            a, b = denominator(before), denominator(after)
+            if min(a, b) <= 0:
+                raise ValueError("Stock must be positive")
+            row = {"through": f"{date['year']}Q{date['quarter']}", "basis": basis}
+            previous = current = 0
+            for kind in ("established_house", "attached_dwelling"):
+                old, new = (sum(q[kind + "_transfers"] for q in w) for w in (before, after))
+                previous += old
+                current += new
+                row[kind + "_change"] = new - old
+                row[kind + "_pp"] = round(50 * (new - old) * (1/a + 1/b), 7)
+            row["stock_pp"] = round(50 * (previous + current) * (1/b - 1/a), 7)
+            row["turnover_change_pp"] = round(100 * (current/b - previous/a), 7)
+            results.append(row)
+    return results
+
+
+def render_turnover(rows):
+    sample = [r for r in rows if r["basis"] == "end"]
+    elements = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img">',
+        '<title>Annual change in Australian housing turnover by component</title>',
+        '<rect width="960" height="480" fill="white"/>',
+        '<g font-family="system-ui, Segoe UI, Arial, sans-serif">',
+        label(46, 52, "The composition of turnover growth", 31, weight=700),
+    ]
+    elements.extend(chart_panel(
+        142, "Four-quarter transfers per 100 dwellings", "Change from a year earlier, by quarter ending",
+        [-2, -1, 0, 1, 2], range(len(sample)),
+        [(i, r["through"]) for i, r in enumerate(sample) if i % 4 == 0],
+        [(name, color, dash, [r[key + "_pp"] for r in sample])
+         for key, name, color, dash in (
+             ("established_house", "Established houses", BLUE, ""),
+             ("attached_dwelling", "Attached dwellings", ORANGE, "8 5"),
+             ("stock", "Stock denominator", TEAL, "3 5"))], reference=0))
+    elements.extend([label(46, 453, "ABS, March 2024 vintage. Components sum to the change in turnover using closing stock.", 15, MUTED), "</g></svg>"])
+    (ROOT / "figures" / "turnover.svg").write_text("\n".join(elements) + "\n", encoding="utf8", newline="\n")
+
+
 def main():
     quarters = read_rows("abs-quarterly.csv")
     annual = annualize(quarters)
@@ -174,6 +225,9 @@ def main():
         *endpoint_ratios(original, "source_tables", "reported_price", ("reported_transaction_volume", "reported_production")),
         *endpoint_ratios(annual, "abs", "dec_mean_price_aud", ("transfers", "completions_sa_sum")),
     ])
+    changes = turnover_changes(quarters)
+    write_rows('turnover.csv', changes)
+    render_turnover(changes)
     render_figure(annual, quarters)
 
 

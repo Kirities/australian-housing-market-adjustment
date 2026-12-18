@@ -14,6 +14,8 @@ In 2023 Australia recorded 3,961 more housing transfers than in 2022, yet turnov
 
 The [report](report.md) tracks these changes over 24 quarters of Australian Bureau of Statistics (ABS) data. It also examines why two measures of transaction volume give opposite signs for the 2021–2022 price–quantity ratio.
 
+The [rolling decomposition](results/turnover.csv) separates changes in established-house and attached-dwelling transfers from growth in housing stock. In 2023 the two segments moved in opposite directions. Turnover fell by 0.029 transfers per 100 dwellings using December stock and 0.030 using average quarterly stock. [View the components](figures/turnover.svg)
+
 ## Read and reproduce
 
 | Material | Contents |
@@ -27,6 +29,7 @@ Run with Python 3.10 or later from the repository root. The script uses the stan
 
 ```sh
 python analysis/reproduce.py
+python -m unittest discover -s tests -v
 ```
 
 Data and figure attribution appear in the [report’s data notes](report.md#data-and-reproduction).

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img">
+<title>Annual change in Australian housing turnover by component</title>
+<rect width="960" height="480" fill="white"/>
+<g font-family="system-ui, Segoe UI, Arial, sans-serif">
+<text x="46" y="52" font-size="31" fill="#17283c" text-anchor="start" font-weight="700">The composition of turnover growth</text>
+<text x="46" y="106" font-size="21" fill="#17283c" text-anchor="start" font-weight="700">Four-quarter transfers per 100 dwellings</text>
+<text x="46" y="129" font-size="14" fill="#47596e" text-anchor="start" font-weight="400">Change from a year earlier, by quarter ending</text>
+<line x1="87" y1="350.0" x2="900" y2="350.0" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="355.0" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">-2</text>
+<line x1="87" y1="298.0" x2="900" y2="298.0" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="303.0" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">-1</text>
+<line x1="87" y1="246.0" x2="900" y2="246.0" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="251.0" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">0</text>
+<line x1="87" y1="194.0" x2="900" y2="194.0" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="199.0" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">1</text>
+<line x1="87" y1="142.0" x2="900" y2="142.0" stroke="#dce5ec" stroke-width="1" stroke-dasharray=""/>
+<text x="75" y="147.0" font-size="13" fill="#47596e" text-anchor="end" font-weight="400">2</text>
+<line x1="87" y1="246.0" x2="900" y2="246.0" stroke="#8d9eaf" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="87.0" y1="350" x2="87.0" y2="355" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="87.0" y="374" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2019Q4</text>
+<line x1="290.25" y1="350" x2="290.25" y2="355" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="290.25" y="374" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2020Q4</text>
+<line x1="493.5" y1="350" x2="493.5" y2="355" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="493.5" y="374" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2021Q4</text>
+<line x1="696.75" y1="350" x2="696.75" y2="355" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="696.75" y="374" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2022Q4</text>
+<line x1="900.0" y1="350" x2="900.0" y2="355" stroke="#47596e" stroke-width="1" stroke-dasharray=""/>
+<text x="900.0" y="374" font-size="13" fill="#47596e" text-anchor="middle" font-weight="400">2023Q4</text>
+<polyline points="87.00,246.35 137.81,239.28 188.62,238.98 239.44,236.88 290.25,232.65 341.06,218.15 391.88,193.46 442.69,191.43 493.50,196.84 544.31,219.75 595.12,250.63 645.94,266.87 696.75,288.73 747.56,291.38 798.38,285.07 849.19,272.49 900.00,249.82" fill="none" stroke="#1c609e" stroke-width="3" stroke-dasharray="" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="87.00" cy="246.35" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="137.81" cy="239.28" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="188.62" cy="238.98" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="239.44" cy="236.88" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="290.25" cy="232.65" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="341.06" cy="218.15" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="391.88" cy="193.46" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="442.69" cy="191.43" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="493.50" cy="196.84" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="544.31" cy="219.75" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="595.12" cy="250.63" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="645.94" cy="266.87" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="696.75" cy="288.73" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="747.56" cy="291.38" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="798.38" cy="285.07" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="849.19" cy="272.49" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<circle cx="900.00" cy="249.82" r="3" fill="white" stroke="#1c609e" stroke-width="2"/>
+<line x1="87" y1="398" x2="117" y2="398" stroke="#1c609e" stroke-width="3" stroke-dasharray=""/>
+<text x="127" y="403" font-size="14" fill="#17283c" text-anchor="start" font-weight="400">Established houses</text>
+<polyline points="87.00,244.61 137.81,239.30 188.62,239.04 239.44,241.23 290.25,241.64 341.06,235.57 391.88,218.97 442.69,211.06 493.50,210.50 544.31,221.51 595.12,241.15 645.94,253.71 696.75,267.22 747.56,269.12 798.38,264.03 849.19,254.69 900.00,240.31" fill="none" stroke="#a84b08" stroke-width="3" stroke-dasharray="8 5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="87.00" cy="244.61" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="137.81" cy="239.30" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="188.62" cy="239.04" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="239.44" cy="241.23" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="290.25" cy="241.64" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="341.06" cy="235.57" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="391.88" cy="218.97" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="442.69" cy="211.06" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="493.50" cy="210.50" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="544.31" cy="221.51" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="595.12" cy="241.15" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="645.94" cy="253.71" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="696.75" cy="267.22" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="747.56" cy="269.12" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="798.38" cy="264.03" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="849.19" cy="254.69" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<circle cx="900.00" cy="240.31" r="3" fill="white" stroke="#a84b08" stroke-width="2"/>
+<line x1="342" y1="398" x2="372" y2="398" stroke="#a84b08" stroke-width="3" stroke-dasharray="8 5"/>
+<text x="382" y="403" font-size="14" fill="#17283c" text-anchor="start" font-weight="400">Attached dwellings</text>
+<polyline points="87.00,249.72 137.81,249.59 188.62,249.37 239.44,249.55 290.25,249.84 341.06,250.30 391.88,250.80 442.69,250.95 493.50,250.84 544.31,250.64 595.12,250.40 645.94,250.06 696.75,249.93 747.56,249.78 798.38,249.59 849.19,249.52 900.00,249.37" fill="none" stroke="#14725c" stroke-width="3" stroke-dasharray="3 5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="87.00" cy="249.72" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="137.81" cy="249.59" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="188.62" cy="249.37" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="239.44" cy="249.55" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="290.25" cy="249.84" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="341.06" cy="250.30" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="391.88" cy="250.80" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="442.69" cy="250.95" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="493.50" cy="250.84" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="544.31" cy="250.64" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="595.12" cy="250.40" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="645.94" cy="250.06" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="696.75" cy="249.93" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="747.56" cy="249.78" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="798.38" cy="249.59" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="849.19" cy="249.52" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<circle cx="900.00" cy="249.37" r="3" fill="white" stroke="#14725c" stroke-width="2"/>
+<line x1="597" y1="398" x2="627" y2="398" stroke="#14725c" stroke-width="3" stroke-dasharray="3 5"/>
+<text x="637" y="403" font-size="14" fill="#17283c" text-anchor="start" font-weight="400">Stock denominator</text>
+<text x="46" y="453" font-size="15" fill="#47596e" text-anchor="start" font-weight="400">ABS, March 2024 vintage. Components sum to the change in turnover using closing stock.</text>
+</g></svg>

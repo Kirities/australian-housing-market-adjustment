@@ -6,7 +6,7 @@
 
 ## Abstract
 
-By December 2023 the mean value of an Australian dwelling had reached A$945,000, 3.1% above December 2021. Annual transfers were down 20.2% and starts were down 27.8% over the same interval. Construction followed a different timetable. In 2021 builders started 49,879 more dwellings than they completed. In 2023 completions exceeded starts by 10,192. Across 24 quarters of Australian Bureau of Statistics (ABS) data, the timing of this reversal helps explain why starts alone give an incomplete picture of the housing available to households.
+By December 2023 the mean value of an Australian dwelling had reached A$945,000, 3.1% above December 2021. Annual transfers were down 20.2% and starts were down 27.8% over the same interval. Construction followed a different timetable. In 2021 builders started 49,879 more dwellings than they completed. In 2023 completions exceeded starts by 10,192. Across 24 quarters of Australian Bureau of Statistics (ABS) data, the timing of this reversal helps explain why starts alone give an incomplete picture of the housing available to households. A decomposition of trading activity shows that attached dwellings accounted for all the net increase in transfers in 2023. The small decline in turnover survives a change in the stock denominator.
 
 ## Prices rebounded while turnover and starts lagged
 
@@ -36,6 +36,34 @@ Starts surged while completions changed little. In the June 2021 quarter, 66,440
 ### The national rebound and two city markets
 
 In Melbourne and Darwin, December-quarter sale medians for established houses were still below their 2021 levels in 2023. Melbourne rose from A$735,000 in 2018 to A$940,000 in 2021 before easing to A$864,000 in 2023. Darwin moved from A$510,000 to A$600,000 to A$587,300. In 2023 Q4 those medians summarize 14,293 established-house transfers in Melbourne and 332 in Darwin. These unstratified medians reflect the mix of homes sold, while the national measure values the broader dwelling stock. Comparing the supply response across cities would require matching local construction by dwelling type with developable land, infrastructure and planning conditions. [ABS, Total Value of Dwellings, Table 2](https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/mar-quarter-2024)
+
+## Where the recovery in trading occurred
+
+A transfer count measures market activity. Dividing by stock asks how frequently a dwelling changes hands on average, allowing for repeated sales. The distinction becomes material when trading is nearly flat. In 2023 established-house transfers fell by 8,122 and attached-dwelling transfers increased by 12,083. The aggregate increase concealed opposite movements in the two segments.
+
+For each quarter from 2019 Q4 onward, compare the latest four quarters (1) with the preceding four (0). Write $T=H+A$ for transfers of established houses and attached dwellings combined, $S$ for closing stock and $R=100T/S$. Averaging the two possible orders of updating counts and reciprocal stock gives an exact decomposition.
+
+$$
+\Delta R =
+50(\Delta H+\Delta A)(1/S_0+1/S_1)
++50(T_0+T_1)(1/S_1-1/S_0).
+$$
+
+The first term assigns each segment the same average reciprocal stock. The second assigns stock growth the average transfer count. This splits the interaction equally and avoids choosing a base year for the weights. Each component is measured in annual transfers per 100 dwellings. Segment contributions use national stock throughout, so a larger contribution could reflect a larger segment or faster trading within it.
+
+![Annual contributions reverse sharply in 2022. By late 2023 attached dwellings contribute positively while houses and stock growth contribute negatively.](figures/turnover.svg)
+
+**Figure 2.** Components of the annual change in turnover. Adjacent estimates share observations. The 17 endpoints describe timing and cannot be treated as independent replications. [All windows and denominators](results/turnover.csv)
+
+| Year ending December | Houses | Attached | Stock | Net | Net using mean quarterly stock |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2021 | +0.945 | +0.683 | −0.093 | +1.535 | +1.542 |
+| 2022 | −0.822 | −0.408 | −0.076 | −1.305 | −1.318 |
+| 2023 | −0.074 | +0.109 | −0.065 | −0.029 | −0.030 |
+
+Values are rounded independently. In 2022 both segments contracted. In 2023 the combined count contribution recovered to +0.036 per 100 dwellings, too little to offset the denominator effect. Using the arithmetic mean of four quarter-end stocks approximates exposure during each year and leaves the result almost unchanged. Timing matters more. Through September 2023 the annual decline still reached 0.744 per 100. The near recovery visible in December therefore depends on the final quarter entering the window.
+
+At the 2022 turnover rate, the extra 154,400 dwellings would have required about 7,190 additional transfers to maintain turnover in 2023. This accounting benchmark holds trading intensity constant. It says nothing about how many households were seeking homes or whether newly completed homes traded.
 
 ## How prices, turnover and delivery adjust
 
@@ -94,6 +122,6 @@ Adequate, safe and affordable housing is directly addressed under UN Sustainable
 - **Construction.** ABS *Building Activity, Australia*, March 2024, seasonally adjusted series in the national total-dwelling commencement and completion chart tables. Annual figures sum four quarterly values. Starts minus completions compares flows from different cohorts and serves as a pipeline indicator. [Release and chart tables](https://www.abs.gov.au/statistics/industry/building-and-construction/building-activity-australia/mar-2024)
 - **Original input.** The [source-table extract](data/source-tables.csv) transcribes Tables 1 and 3 (original report pages 2 and 9), with published ratios compared against Tables 5 and 8 and the long-window text. The source labels the price as USD. Its first five observations exactly match the fixed-vintage ABS December stock means in AUD, and the source gives no conversion method. The final price differs from the fixed-vintage series. The transaction and production definitions are undocumented at the series level. They are retained as reported inputs for the audit. The source’s transaction volumes are roughly an order of magnitude above the ABS totals.
 
-The [analysis script](analysis/reproduce.py) reads the [quarterly extract](data/abs-quarterly.csv) and source tables and rebuilds the results and figure. The extracts freeze published vintages because historical observations may be revised. The national data combine local markets and dwelling types. The results are a historical description and an arithmetic replication.
+The [analysis script](analysis/reproduce.py) reads the [quarterly extract](data/abs-quarterly.csv) and source tables and rebuilds the results and figures. The extracts freeze published vintages because historical observations may be revised. The national data combine local markets and dwelling types. The results are a historical description and an arithmetic replication.
 
-The ABS extracts, derived tables and figure are based on Australian Bureau of Statistics data, © Commonwealth of Australia, reused under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [ABS copyright and reuse terms](https://www.abs.gov.au/website-privacy-copyright-and-disclaimer)
+The ABS extracts, derived tables and figures are based on Australian Bureau of Statistics data, © Commonwealth of Australia, reused under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [ABS copyright and reuse terms](https://www.abs.gov.au/website-privacy-copyright-and-disclaimer)
