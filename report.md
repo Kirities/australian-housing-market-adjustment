@@ -6,7 +6,7 @@
 
 ## Abstract
 
-Australia’s mean dwelling value recovered by December 2023, reaching A$945,000, 3.1% above December 2021. Over the same two years, annual transfers fell 20.2% and dwelling starts fell 27.8%. This report uses 24 quarters of Australian Bureau of Statistics (ABS) data to trace that divergence back to the 2021 boom, when starts exceeded completions by 49,879 dwellings. The analysis distinguishes the repricing of the existing stock from the decisions to trade, start building and complete a dwelling. It also recomputes the original study’s price–quantity ratios and sets out what this chronology implies for tracking new supply and access to housing.
+By December 2023 the mean value of an Australian dwelling had reached A$945,000, 3.1% above December 2021. Annual transfers were down 20.2% and starts were down 27.8% over the same interval. Construction followed a different timetable. In 2021 builders started 49,879 more dwellings than they completed. In 2023 completions exceeded starts by 10,192. Across 24 quarters of Australian Bureau of Statistics (ABS) data, the timing of this reversal helps explain why starts alone give an incomplete picture of the housing available to households.
 
 ## Prices rebounded while turnover and starts lagged
 

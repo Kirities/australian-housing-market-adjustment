@@ -4,15 +4,15 @@
 
 ## Turnover and the construction pipeline, 2018–2023
 
-By the end of 2023, Australia’s mean dwelling value had surpassed its 2021 level, even as property turnover and new construction starts remained well below their 2021 highs. This report reconstructs 24 quarters from Australian Bureau of Statistics (ABS) releases to examine how that gap emerged and what it reveals about housing market adjustment.
+In 2023 Australia recorded 3,961 more housing transfers than in 2022, yet turnover fell slightly. The housing stock grew faster than the number of sales. Over the same year the mean value of a dwelling rose 6.1%, and builders completed 10,192 more homes than they started.
 
 ![Two panels show a transfer peak in 2021, a price rebound in 2023, and a surge in starts in mid-2021 while completions remained subdued.](figures/housing-cycle.svg)
 
 - **Prices recovered faster than trading.** The December 2023 mean reached A$945,000, 3.1% above December 2021. Annual transfers were still 20.2% below 2021, and turnover fell from 5.96 to 4.63 transfers per 100 dwellings over those two years.
 - **The 2021 construction surge was concentrated in starts.** Quarterly starts reached 66,440 in the June quarter. Over the full year, starts exceeded completions by 49,879 dwellings.
-- **By 2023, new projects had slowed while earlier projects were still being delivered.** Starts were 27.8% below 2021. Completions edged up 1.0% from 2022, while remaining 20.1% below 2018.
+- **The gap reversed in 2023.** Builders started 165,132 dwellings and completed 175,324. Compared with 2022, starts fell 9.5% while completions rose 1.0%.
 
-The report connects the chronology to financing conditions, household formation and construction delays. It then revisits the original price–quantity calculations and shows why affordability policy needs to track access to housing and actual delivery alongside prices.
+The [report](report.md) tracks these changes over 24 quarters of Australian Bureau of Statistics (ABS) data. It also examines why two measures of transaction volume give opposite signs for the 2021–2022 price–quantity ratio.
 
 ## Read and reproduce
 
