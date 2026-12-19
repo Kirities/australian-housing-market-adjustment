@@ -24,6 +24,34 @@ The [report](report.md) tracks these changes over 24 quarters of Australian Bure
 
 The [rolling decomposition](results/turnover.csv) separates changes in established-house and attached-dwelling transfers from growth in housing stock. In 2023 the two segments moved in opposite directions. Turnover fell by 0.029 transfers per 100 dwellings using December stock and 0.030 using average quarterly stock. [View the components](figures/turnover.svg)
 
+### A measure of time gained
+
+A development that delivers a hundred homes one quarter early provides a hundred additional dwelling-quarters of potential use, even if both schedules finish with exactly the same number of units. The paper applies this distinction to the assessment of construction delays. Comparing occupied homes at a fixed date measures the lasting difference in availability. Summing the quarterly differences also captures the value of earlier access for families who would otherwise have had to extend a lease or remain in temporary accommodation.
+
+## Within-year contributions to annual growth
+
+A comparison of the same quarters a year apart reveals a reversal within 2023. In March, transfers were down 27,257. The following quarter narrowed the loss by recording a smaller year-on-year decline of 7,675. By September the market had begun to recover, with 15,683 more transactions than a year earlier. The final quarter supplied another 23,210. The increase for the year therefore depended on a strong second half and a relatively low base at the end of 2022. Even after the recovery, the December quarter recorded 31,993 fewer transactions than in the corresponding quarter of 2021.
+
+The sequence also changes the interpretation of demand for different forms of housing. Attached dwellings led the annual gain, but established houses accounted for 11,427 of the extra transactions in the final quarter, almost half the increase. A prospective buyer looking at the annual totals might reasonably infer that activity in the established market was still contracting at year end. The quarterly observations place most of the weakness early in the year. In the [ABS extract](data/abs-quarterly.csv), the two markets had both moved above their year-earlier counts by September.
+
+## Transaction volume at constant turnover
+
+Australia added 154,400 dwellings to its measured stock between the final quarters of 2022 and 2023. If each additional hundred dwellings had generated the previous national average of about 4.66 annual transactions, total transfers would have grown by roughly 7,190. The observed increase covered about 55% of that amount. A shortfall of about 3,229 sales relative to this benchmark is small compared with the 133,937 transactions lost in 2022. The earlier contraction accounts for most of the distance from the boom.
+
+This calculation gives equal weight to a dwelling entering the stock in December and one available throughout the year. Using the average of quarterly stocks allows for their different exposure to the market. The near agreement of the two estimates makes it useful to turn to the regional and tenure composition of the stock. A new rental development kept under one owner could house many households with few individual transfers. A neighbourhood of established owner-occupied dwellings could generate many sales through moves within the existing stock. Either pattern can change the national rate without changing the ease of finding a rental home in the other market.
+
+## The legacy of the building surge
+
+The flow of work entering construction exceeded completions by 49,879 dwellings in 2021 and another 8,849 in 2022. The reversal in 2023 absorbed about a sixth of the combined excess. Across these three years, builders started 48,536 more dwellings than they completed. Tracking the sequence helps distinguish a recent slowdown in commitments from the accumulated work that may still be available to sustain delivery. Measuring the actual unfinished inventory would also require a starting balance and information on projects leaving construction before completion.
+
+The corresponding 2019 episode offers a useful comparison. That year completions exceeded starts by 27,348 and more than 200,000 homes were completed. By 2023 the market again delivered more units than it started, this time at an annual pace of just over 175,000 completions. A negative balance can arise during a period of high output or as both flows fall to relatively low levels. For planning schools, utilities and transport, the level and location of delivery matter alongside the direction of change in the pipeline.
+
+## From national indicators to local decisions
+
+For a housing authority assessing buyer assistance, the most informative comparison would follow eligible households through loan approval, purchase and occupancy. Higher counts alone could capture purchases brought forward from the following year. For an authority financing utility connections, the corresponding evidence would link individual sites to approval, connection, start and completion dates. This would show whether an earlier connection advances the date a household can move in or merely shifts waiting time to another stage of construction.
+
+The [price and quantity comparisons](results/endpoint-ratios.csv) explain why these questions require different evidence. Changing the growth formula alters the magnitude of a ratio. Changing the transaction series reverses its sign in 2022. Substituting completions changes the underlying economic question again, because the homes delivered during a downturn may have been financed under very different conditions. The paper follows these distinctions through the original annual tables and the quarterly official series.
+
 ## Read and reproduce
 
 | Material | Contents |
