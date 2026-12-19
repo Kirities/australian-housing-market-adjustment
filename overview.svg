@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="304" viewBox="0 0 1160 304" role="img" aria-labelledby="label">
+<title id="label">Annual housing turnover</title>
+<rect width="1160" height="304" fill="#102638"/>
+<path d="M456 32V272" stroke="#446077"/>
+<rect x="38" y="40" width="24" height="5" fill="#6edbc6"/>
+<text x="75" y="49" fill="#6edbc6" font-size="18" font-family="Arial, sans-serif" font-weight="700" text-anchor="start">HOUSING ECONOMICS</text>
+<text x="36" y="137" fill="#f6f9fb" font-size="64" font-family="Arial, sans-serif" font-weight="700" text-anchor="start">4.63</text>
+<text x="39" y="175" fill="#f6f9fb" font-size="21" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">Transfers per 100 dwellings in 2023</text>
+<text x="39" y="231" fill="#c0d0dc" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">Australia  /  Closing stock</text>
+<text x="39" y="259" fill="#c0d0dc" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">2018–2023</text>
+<text x="493" y="49" fill="#f6f9fb" font-size="23" font-family="Arial, sans-serif" font-weight="700" text-anchor="start">Annual housing turnover</text>
+<text x="493" y="79" fill="#c0d0dc" font-size="18" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">Transfers per 100 dwellings</text>
+<path d="M705.0 99V278" stroke="#8196a8"/>
+<text x="493" y="119.91666666666667" fill="#f6f9fb" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">2018</text>
+<rect x="705.00" y="107.92" width="224.66" height="12" fill="#6edbc6"/>
+<text x="1118" y="119.91666666666667" fill="#6edbc6" font-size="19" font-family="Arial, sans-serif" font-weight="700" text-anchor="end">4.21</text>
+<text x="493" y="149.75" fill="#f6f9fb" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">2019</text>
+<rect x="705.00" y="137.75" width="221.91" height="12" fill="#6edbc6"/>
+<text x="1118" y="149.75" fill="#6edbc6" font-size="19" font-family="Arial, sans-serif" font-weight="700" text-anchor="end">4.16</text>
+<text x="493" y="179.58333333333331" fill="#f6f9fb" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">2020</text>
+<rect x="705.00" y="167.58" width="236.13" height="12" fill="#6edbc6"/>
+<text x="1118" y="179.58333333333331" fill="#6edbc6" font-size="19" font-family="Arial, sans-serif" font-weight="700" text-anchor="end">4.43</text>
+<text x="493" y="209.41666666666669" fill="#f6f9fb" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">2021</text>
+<rect x="705.00" y="197.42" width="318.00" height="12" fill="#6edbc6"/>
+<text x="1118" y="209.41666666666669" fill="#6edbc6" font-size="19" font-family="Arial, sans-serif" font-weight="700" text-anchor="end">5.96</text>
+<text x="493" y="239.25" fill="#f6f9fb" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">2022</text>
+<rect x="705.00" y="227.25" width="248.38" height="12" fill="#6edbc6"/>
+<text x="1118" y="239.25" fill="#6edbc6" font-size="19" font-family="Arial, sans-serif" font-weight="700" text-anchor="end">4.66</text>
+<text x="493" y="269.08333333333337" fill="#f6f9fb" font-size="19" font-family="Arial, sans-serif" font-weight="400" text-anchor="start">2023</text>
+<rect x="705.00" y="257.08" width="246.83" height="12" fill="#6edbc6"/>
+<text x="1118" y="269.08333333333337" fill="#6edbc6" font-size="19" font-family="Arial, sans-serif" font-weight="700" text-anchor="end">4.63</text>
+</svg>

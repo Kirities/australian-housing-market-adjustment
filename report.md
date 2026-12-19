@@ -1,14 +1,16 @@
 # Price Dynamics and Supply Adjustment in Australian Housing
 
+*Turnover, dwelling values and the construction pipeline, 2018–2023*
+
 [简体中文](report.zh-CN.md) · [Project overview](README.md)
 
-**Turnover and the construction pipeline, 2018–2023**
+**Keywords**  Housing turnover · Stock–flow analysis · Construction lags
 
 ## Abstract
 
 By December 2023 the mean value of an Australian dwelling had reached A$945,000, 3.1% above December 2021. Annual transfers were down 20.2% and starts were down 27.8% over the same interval. Construction followed a different timetable. In 2021 builders started 49,879 more dwellings than they completed. In 2023 completions exceeded starts by 10,192. Across 24 quarters of Australian Bureau of Statistics (ABS) data, the timing of this reversal helps explain why starts alone give an incomplete picture of the housing available to households. A decomposition of trading activity shows that attached dwellings accounted for all the net increase in transfers in 2023. The small decline in turnover survives a change in the stock denominator.
 
-## Prices rebounded while turnover and starts lagged
+## Dwelling values, market turnover and construction starts
 
 ![Annual indices show the different paths of prices, transfers and completions. Quarterly starts surge in mid-2021 and then retreat, while completions change more gradually.](figures/housing-cycle.svg)
 
@@ -27,7 +29,7 @@ The divergence opened in 2022. Annual transfers fell 20.8%, the December mean pr
 
 In 2023, the December mean price rose 6.1% and transfers gained just 0.8%. The stock grew fast enough for turnover per 100 dwellings to slip from 4.66 to 4.63, compared with 5.96 in 2021. Annual starts fell another 9.5% while completions rose 1.0%. High borrowing costs and renewed population growth formed the backdrop to the rebound. The year-end cash rate target was 4.35%, and the ABS recorded net overseas migration of 518,000 people in the 2022–23 financial year. These developments operated on different margins. Borrowing costs affect purchase budgets and project finance, while new households add to demand for a place to live across tenures. [RBA cash rate history](https://www.rba.gov.au/statistics/cash-rate/) · [ABS, Overseas Migration, 2022–23](https://www.abs.gov.au/statistics/people/population/overseas-migration/2022-23-financial-year)
 
-### How the 2021 boom entered the construction pipeline
+### Construction activity in 2021
 
 Starts had already weakened before the pandemic. In 2019 they fell 21.9% while turnover held near 4.2 transfers per 100 dwellings. The 2021 boom accelerated the recovery in starts and lifted trading. Transfers reached 644,739, up 37.1% from 2020, and the December mean price rose 24.1%. The RBA linked this expansion to low interest rates, support including HomeBuilder, and changing preferences for space. [RBA, February 2022](https://www.rba.gov.au/publications/smp/2022/feb/domestic-economic-conditions.html) · [RBA, August 2022](https://www.rba.gov.au/publications/smp/2022/aug/domestic-economic-conditions.html)
 
@@ -37,7 +39,7 @@ Starts surged while completions changed little. In the June 2021 quarter, 66,440
 
 In Melbourne and Darwin, December-quarter sale medians for established houses were still below their 2021 levels in 2023. Melbourne rose from A$735,000 in 2018 to A$940,000 in 2021 before easing to A$864,000 in 2023. Darwin moved from A$510,000 to A$600,000 to A$587,300. In 2023 Q4 those medians summarize 14,293 established-house transfers in Melbourne and 332 in Darwin. These unstratified medians reflect the mix of homes sold, while the national measure values the broader dwelling stock. Comparing the supply response across cities would require matching local construction by dwelling type with developable land, infrastructure and planning conditions. [ABS, Total Value of Dwellings, Table 2](https://www.abs.gov.au/statistics/economy/price-indexes-and-inflation/total-value-dwellings/mar-quarter-2024)
 
-## Where the recovery in trading occurred
+## Housing transfers by dwelling type
 
 A transfer count measures market activity. Dividing by stock asks how frequently a dwelling changes hands on average, allowing for repeated sales. The distinction becomes material when trading is nearly flat. In 2023 established-house transfers fell by 8,122 and attached-dwelling transfers increased by 12,083. The aggregate increase concealed opposite movements in the two segments.
 
@@ -65,13 +67,17 @@ Values are rounded independently. In 2022 both segments contracted. In 2023 the 
 
 At the 2022 turnover rate, the extra 154,400 dwellings would have required about 7,190 additional transfers to maintain turnover in 2023. This accounting benchmark holds trading intensity constant. It says nothing about how many households were seeking homes or whether newly completed homes traded.
 
-## How prices, turnover and delivery adjust
+### A constant-turnover benchmark
+
+Applying the 2022 turnover rate to the 2023 housing stock gives a benchmark of roughly 517,992 transfers (510,802 × 11,123,400 / 10,969,000). Actual transfers reached 514,763, about 3,229 below that benchmark. Holding turnover steady would have required roughly 7,190 additional transfers over the prior year, of which the market delivered 3,961. This comparison translates a change of just 0.029 transfers per 100 dwellings into the number of transactions needed to keep pace with stock growth. [Underlying estimates](results/annual-indicators.csv)
+
+## Adjustment in prices, turnover and housing delivery
 
 **Values and transfers.** Stock valuations can change as financing conditions, rents and expectations shift. A transfer occurs when a willing seller and a buyer who can fund the purchase agree on a price. Household formation adds demand for housing services. How much of that demand results in purchases depends on tenure choices, incomes, deposits and credit conditions. Higher rents can make buying more attractive for households with financing while making it harder for other renters to save a deposit. [Saunders and Tulip, 2019](https://www.rba.gov.au/publications/rdp/2019/2019-01/)
 
 **Starts and completions.** New projects require serviced land, approvals, funding, workers and materials. Costs and approval times affect whether projects go ahead, and construction schedules determine when starts become completions. The net addition to the stock also reflects demolitions and conversions. The 2021–2023 sequence is consistent with a lag between the decision to build and delivery, leaving current starts and completions exposed to different sets of conditions. [Saunders and Tulip, construction appendix](https://www.rba.gov.au/publications/rdp/2019/2019-01/appendix-b.html) · [National Housing Supply and Affordability Council, 2024](https://nhsac.gov.au/sites/nhsac.gov.au/files/2024-05/state-of-the-housing-system-2024.pdf)
 
-## What the price–quantity ratios measure
+## Interpretation of price–quantity ratios
 
 The 2021–2022 transfer result illustrates how much the interpretation depends on the quantity series. With the original table, lower prices coincide with higher reported transaction volume. In the ABS data, prices and transfers both fell. To compare the original and official observations across all intervals, the analysis computes
 

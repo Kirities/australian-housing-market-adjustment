@@ -1,8 +1,16 @@
-# Australia’s housing rebound left turnover behind
+# Price Dynamics and Supply Adjustment in Australian Housing
 
-*Housing stock, transfers and construction flows, 2018–2023*
+*Turnover, dwelling values and the construction pipeline, 2018–2023*
 
 [简体中文](README.zh-CN.md) · [Full report](report.md) · [Python analysis](analysis/reproduce.py)
+
+Australia’s housing market moves on three different schedules. Sales respond to financing conditions, valuations reflect the entire dwelling stock, and completions depend on projects started several quarters earlier. This study aligns 24 quarters of national data and separates changes in trading activity from growth in the housing stock.
+
+![4.63 transfers per 100 dwellings in 2023](overview.svg)
+
+[Figure data](results/annual-indicators.csv) · [Figure code](tools/render_overview.py)
+
+## Market activity and construction
 
 In 2023 Australia recorded 3,961 more housing transfers than in 2022, yet turnover fell slightly. The housing stock grew faster than the number of sales. Over the same year the mean value of a dwelling rose 6.1%, and builders completed 10,192 more homes than they started.
 
@@ -33,3 +41,5 @@ python -m unittest discover -s tests -v
 ```
 
 Data and figure attribution appear in the [report’s data notes](report.md#data-and-reproduction).
+
+To refresh the overview chart after rebuilding the tables, run `python tools/render_overview.py`.
