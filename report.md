@@ -125,3 +125,11 @@ Adequate, safe and affordable housing is directly addressed under UN Sustainable
 The [analysis script](analysis/reproduce.py) reads the [quarterly extract](data/abs-quarterly.csv) and source tables and rebuilds the results and figures. The extracts freeze published vintages because historical observations may be revised. The national data combine local markets and dwelling types. The results are a historical description and an arithmetic replication.
 
 The ABS extracts, derived tables and figures are based on Australian Bureau of Statistics data, © Commonwealth of Australia, reused under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [ABS copyright and reuse terms](https://www.abs.gov.au/website-privacy-copyright-and-disclaimer)
+
+## Checks against the original releases
+
+All 144 entries for 2018 Q1 through 2023 Q4 (24 quarters × six measures) agree with the ABS vintages above. On Table 1's Data1 sheet, multiply columns AK and AT by 1,000. Sum the two regional blocks in Table 2 separately each quarter. In the Building Activity charts the adjusted column follows trend for starts and precedes trend for completions. Table 2 also confirms all six Melbourne and Darwin medians and both final-quarter transfer counts quoted above.
+
+The 18 original-table entries support arithmetic replication only. The underlying manuscript and series were unavailable for independent comparison. The 2023 input price is 949,400 against A$945,000 in this ABS vintage. With different currency labels, the numerical gap of 4,400 cannot be attributed to exchange rates or revisions.
+
+RBA records confirm December targets of 0.10%, 3.10% and 4.35% in 2021, 2022 and 2023. The migration figure of 518,000 uses the cited ABS financial-year release. The two RBA statements provide market context. Trent Saunders and Peter Tulip, *A Model of the Australian Housing Market* (RBA Research Discussion Paper 2019-01, Appendix B), describe construction lags. The Council's 2024 report (PDF page 35) discusses financing costs. Neither supplies coefficients for the ratios. UN target 11.1, Goal 3 and the WHO guidelines frame the housing and health discussion. No health outcomes were measured.
